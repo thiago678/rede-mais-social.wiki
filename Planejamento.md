@@ -1,5 +1,7 @@
 # Planejamento
 
+Links rápidos: [[Home]] • [[Planejamento]] • [[Protótipo]] • [[Modelos UML]] • [[Requisitos]] • [[Contribuição Individual]]
+
 ## Sprints e Entregas
 - **Sprint 1**: Setup do repositório (branches, README e WIKI) + Protótipo UC002 (Thiago) e UC003 (Lorenzo).
 - **Sprint 2**: Modelagem UML (casos de uso, atividades, sequência e classes) para ambos os cenários.
