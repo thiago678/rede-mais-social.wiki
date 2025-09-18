@@ -1,6 +1,6 @@
 # Rede Mais Social — WIKI
 
-Links rápidos: [[Projeto]] • [[Planejamento]] • [[Protótipo]] • [[Modelos UML]] • [[Requisitos]] • [[Contribuição Individual]]
+Links rápidos: [[Home]] • [[Planejamento]] • [[Protótipo]] • [[Modelos UML]] • [[Requisitos]] • [[Contribuição Individual]]
 
 ## Cenários do Projeto
 - **UC002 — Solicitar Afiliação (Voluntário)**
