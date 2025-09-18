@@ -38,3 +38,6 @@ Fluxos alternativos:
 
 ## Observação
 As telas serão representadas por wireframes (PNG ou PDF) na pasta `/prototipo` do repositório.
+
+[atividade_1.pdf](https://github.com/user-attachments/files/22416006/atividade_1.pdf)
+
