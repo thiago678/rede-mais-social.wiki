@@ -1,6 +1,6 @@
 # Planejamento
 
-Links rápidos: [[Home]] • [[Planejamento]] • [[Protótipo]] • [[Modelos UML]] • [[Requisitos]] • [[Contribuição Individual]]
+Links rápidos: [[Home]] • [[Atividade 01 ‐ 18 09 2025]] • [[Planejamento]] • [[Protótipo]] • [[Modelos UML]] • [[Requisitos]] • [[Contribuição Individual]]
 
 ## Sprints e Entregas
 - **Sprint 1**: Setup do repositório (branches, README e WIKI) + Protótipo UC002 (Thiago) e UC003 (Lorenzo).
