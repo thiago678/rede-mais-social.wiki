@@ -1,6 +1,6 @@
 # Protótipo (Sequência de Telas)
 
-Links rápidos: [[O projeto]] • [[Planejamento]] • [[Protótipo]] • [[Modelos UML]] • [[Requisitos]] • [[Contribuição Individual]]
+Links rápidos: [[Home]] • [[Planejamento]] • [[Protótipo]] • [[Modelos UML]] • [[Requisitos]] • [[Contribuição Individual]]
 
 ## UC002 — Solicitar Afiliação (Voluntário)
 Fluxo principal:
