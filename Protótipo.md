@@ -38,7 +38,3 @@ Fluxos alternativos:
 
 ---
 
-## Observação
-As telas serão representadas por wireframes (PNG ou PDF) na pasta `/prototipo` do repositório.
-
-
