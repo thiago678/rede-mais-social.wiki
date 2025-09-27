@@ -1,3 +1,6 @@
+## Domínio — UC002 (Solicitar Afiliação – Voluntário)
+
+```mermaid
 classDiagram
 direction LR
 
@@ -20,15 +23,8 @@ class Perfil {
   +disponibilidade: string
 }
 
-class Habilidade {
-  +id: UUID
-  +nome: string
-}
-
-class Interesse {
-  +id: UUID
-  +nome: string
-}
+class Habilidade { +id: UUID; +nome: string }
+class Interesse { +id: UUID; +nome: string }
 
 class TermoAceite {
   +id: UUID
@@ -38,7 +34,7 @@ class TermoAceite {
 
 class ValidacaoEmailToken {
   +token: string
-  +expiracao: datetime  <<24h>>
+  +expiracao: datetime   <<24h>>
   +usado: boolean
 }
 
@@ -63,11 +59,11 @@ class Afiliação {
   +status: enum(AguardandoValidação,AguardandoAprovação,Aprovado,Rejeitado,Bloqueado)
 }
 
-CandidatoVoluntario "1" -- "1" Perfil : possui >
-CandidatoVoluntario "1" -- "0..*" Habilidade : tem >
-CandidatoVoluntario "1" -- "0..*" Interesse : tem >
-CandidatoVoluntario "1" -- "0..1" TermoAceite : aceita >
-CandidatoVoluntario "1" -- "0..*" ValidacaoEmailToken : recebe >
-CandidatoVoluntario "1" -- "1" Afiliação : gera >
+CandidatoVoluntario "1" -- "1" Perfil : possui
+CandidatoVoluntario "1" -- "0..*" Habilidade : tem
+CandidatoVoluntario "1" -- "0..*" Interesse : tem
+CandidatoVoluntario "1" -- "0..1" TermoAceite : aceita
+CandidatoVoluntario "1" -- "0..*" ValidacaoEmailToken : recebe
+CandidatoVoluntario "1" -- "1" Afiliação : gera
 CandidatoVoluntario "1" -- "0..*" CertidaoNegativa : anexa (PJ)
 CandidatoVoluntario "0..1" -- "1" RepresentanteLegal : é representado por (PJ)
