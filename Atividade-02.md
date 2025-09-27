@@ -17,6 +17,62 @@ A partir desses elementos, na **Atividade 02** foi possível estruturar o **Diag
 
 ---
 
+## Classes do Domínio – UC002 (Solicitar Afiliação – Voluntário)
+
+**CandidatoVoluntario**  
+- id: UUID  
+- email: string  
+- cpfCnpj: string  
+- tipoPessoa: enum(PF,PJ)  
+- nome: string  
+- sexo: string  
+- dataNascimento: date  
+- nacionalidade: string  
+- profissao: string  
+- statusAfiliacao: enum(Bloqueado, AguardandoValidacao, AguardandoAprovacao, Aprovado, Rejeitado)  
+
+**Perfil**  
+- id: UUID  
+- biografia: string  
+- disponibilidade: string  
+
+**Habilidade**  
+- id: UUID  
+- nome: string  
+
+**Interesse**  
+- id: UUID  
+- nome: string  
+
+**TermoAceite**  
+- id: UUID  
+- aceitoEm: datetime  
+- ip: string  
+
+**ValidacaoEmailToken**  
+- token: string  
+- expiracao: datetime (24h)  
+- usado: boolean  
+
+**CertidaoNegativa**  
+- id: UUID  
+- tipo: string  
+- arquivoUrl: string  
+- emitidaEm: date  
+
+**RepresentanteLegal**  
+- id: UUID  
+- nome: string  
+- email: string  
+- docIdentificacao: string  
+
+**Afiliacao**  
+- id: UUID  
+- criadoEm: datetime  
+- atualizadoEm: datetime  
+- status: enum(AguardandoValidacao, AguardandoAprovacao, Aprovado, Rejeitado, Bloqueado)  
+
+
 ## Domínio — UC002 (Solicitar Afiliação – Voluntário)
 
 ```mermaid
@@ -87,6 +143,49 @@ CandidatoVoluntario "1" -- "1" Afiliacao : gera
 CandidatoVoluntario "1" -- "0..*" CertidaoNegativa : anexa (PJ)
 CandidatoVoluntario "0..1" -- "1" RepresentanteLegal : representado por (PJ)
 ```
+## Classes do Domínio – UC003 (Aprovar Afiliação – R+S)
+
+**RepresentanteRMS**  
+- id: UUID  
+- nome: string  
+- email: string  
+- perfil: string  
+
+**ONG**  
+- id: UUID  
+- nome: string  
+- cnpj: string  
+- areaAtuacao: string  
+- necessidades: string  
+
+**Campanha**  
+- id: UUID  
+- titulo: string  
+- descricao: string  
+- tagsPerfil: string  
+
+**Recomendacao**  
+- id: UUID  
+- criadoEm: datetime  
+
+**Usuario**  
+- id: UUID  
+- login: string  
+- senhaHash: string  
+- role: enum(VOLUNTARIO, RMS)  
+
+**NotificacaoEmail**  
+- id: UUID  
+- assunto: string  
+- corpo: string  
+- enviadoEm: datetime  
+- destinatario: string  
+
+**Afiliacao**  
+- id: UUID  
+- status: enum(AguardandoAprovacao, Aprovado, Rejeitado)  
+
+
 ## Domínio — UC003 (Aprovar Afiliação – Rede Mais Social)
 
 ```mermaid
