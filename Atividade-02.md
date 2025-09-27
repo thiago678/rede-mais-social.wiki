@@ -17,9 +17,6 @@ A partir desses elementos, na **Atividade 02** foi possível estruturar o **Diag
 
 ---
 
-✅ Dessa forma, há **coerência entre as entregas**: o que foi levantado na *Atividade 01* (regras, telas e candidatos a classes) fundamenta os **diagramas de classes do domínio** apresentados nesta *Atividade 02*.
-
-
 ## Domínio — UC002 (Solicitar Afiliação – Voluntário)
 
 ```mermaid
