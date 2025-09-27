@@ -14,7 +14,7 @@ class CandidatoVoluntario {
   +dataNascimento: date
   +nacionalidade: string
   +profissao: string
-  +statusAfiliação: enum(Bloqueado,AguardandoValidação,AguardandoAprovação,Aprovado,Rejeitado)
+  +statusAfiliacao: enum(Bloqueado,AguardandoValidacao,AguardandoAprovacao,Aprovado,Rejeitado)
 }
 
 class Perfil {
@@ -34,7 +34,7 @@ class TermoAceite {
 
 class ValidacaoEmailToken {
   +token: string
-  +expiracao: datetime   <<24h>>
+  +expiracao: datetime <<24h>>
   +usado: boolean
 }
 
@@ -52,11 +52,11 @@ class RepresentanteLegal {
   +docIdentificacao: string
 }
 
-class Afiliação {
+class Afiliacao {
   +id: UUID
   +criadoEm: datetime
   +atualizadoEm: datetime
-  +status: enum(AguardandoValidação,AguardandoAprovação,Aprovado,Rejeitado,Bloqueado)
+  +status: enum(AguardandoValidacao,AguardandoAprovacao,Aprovado,Rejeitado,Bloqueado)
 }
 
 CandidatoVoluntario "1" -- "1" Perfil : possui
@@ -64,9 +64,9 @@ CandidatoVoluntario "1" -- "0..*" Habilidade : tem
 CandidatoVoluntario "1" -- "0..*" Interesse : tem
 CandidatoVoluntario "1" -- "0..1" TermoAceite : aceita
 CandidatoVoluntario "1" -- "0..*" ValidacaoEmailToken : recebe
-CandidatoVoluntario "1" -- "1" Afiliação : gera
+CandidatoVoluntario "1" -- "1" Afiliacao : gera
 CandidatoVoluntario "1" -- "0..*" CertidaoNegativa : anexa (PJ)
-CandidatoVoluntario "0..1" -- "1" RepresentanteLegal : é representado por (PJ)
+CandidatoVoluntario "0..1" -- "1" RepresentanteLegal : representado por (PJ)
 
 
 ---
@@ -122,22 +122,22 @@ class NotificacaoEmail {
   +destinatario: string
 }
 
-class Afiliação {
+class Afiliacao {
   +id: UUID
-  +status: enum(AguardandoAprovação,Aprovado,Rejeitado)
+  +status: enum(AguardandoAprovacao,Aprovado,Rejeitado)
 }
 
-RepresentanteRMS "1" -- "0..*" Afiliação : avalia
-Afiliação "1" -- "0..*" Recomendacao : emite
+RepresentanteRMS "1" -- "0..*" Afiliacao : avalia
+Afiliacao "1" -- "0..*" Recomendacao : emite
 Recomendacao "1" -- "0..1" ONG : sugere
 Recomendacao "1" -- "0..1" Campanha : sugere
-Afiliação "1" -- "0..*" NotificacaoEmail : dispara
-Afiliação "1" -- "1" Usuario : cria acesso
+Afiliacao "1" -- "0..*" NotificacaoEmail : dispara
+Afiliacao "1" -- "1" Usuario : cria acesso
 
 
 ---
 
-# 🧩 **Domínio Consolidado** (UC002 + UC003)
+# 🧩 Domínio Consolidado (UC002 + UC003)
 
 ```markdown
 ## Domínio Consolidado (UC002 + UC003)
@@ -152,7 +152,7 @@ class CandidatoVoluntario {
   +cpfCnpj: string
   +tipoPessoa: enum(PF,PJ)
   +nome: string
-  +statusAfiliação: enum(Bloqueado,AguardandoValidação,AguardandoAprovação,Aprovado,Rejeitado)
+  +statusAfiliacao: enum(Bloqueado,AguardandoValidacao,AguardandoAprovacao,Aprovado,Rejeitado)
 }
 
 class Perfil { +id: UUID; +biografia: string; +disponibilidade: string }
@@ -163,10 +163,10 @@ class ValidacaoEmailToken { +token: string; +expiracao: datetime; +usado: boolea
 class CertidaoNegativa { +id: UUID; +tipo: string; +arquivoUrl: string; +emitidaEm: date }
 class RepresentanteLegal { +id: UUID; +nome: string; +email: string; +docIdentificacao: string }
 
-class Afiliação {
+class Afiliacao {
   +id: UUID
   +criadoEm: datetime
-  +status: enum(AguardandoValidação,AguardandoAprovação,Aprovado,Rejeitado,Bloqueado)
+  +status: enum(AguardandoValidacao,AguardandoAprovacao,Aprovado,Rejeitado,Bloqueado)
 }
 
 class RepresentanteRMS { +id: UUID; +nome: string; +email: string; +perfil: string }
@@ -182,14 +182,14 @@ CandidatoVoluntario "1" -- "0..*" Habilidade : tem
 CandidatoVoluntario "1" -- "0..*" Interesse : tem
 CandidatoVoluntario "1" -- "0..1" TermoAceite : aceita
 CandidatoVoluntario "1" -- "0..*" ValidacaoEmailToken : recebe
-CandidatoVoluntario "1" -- "1" Afiliação : gera
+CandidatoVoluntario "1" -- "1" Afiliacao : gera
 CandidatoVoluntario "1" -- "0..*" CertidaoNegativa : anexa (PJ)
-CandidatoVoluntario "0..1" -- "1" RepresentanteLegal : é representado por (PJ)
+CandidatoVoluntario "0..1" -- "1" RepresentanteLegal : representado por (PJ)
 
 %% Ligações UC003
-RepresentanteRMS "1" -- "0..*" Afiliação : avalia
-Afiliação "1" -- "0..*" Recomendacao : emite
+RepresentanteRMS "1" -- "0..*" Afiliacao : avalia
+Afiliacao "1" -- "0..*" Recomendacao : emite
 Recomendacao "0..*" -- "0..1" ONG : sugere
 Recomendacao "0..*" -- "0..1" Campanha : sugere
-Afiliação "1" -- "0..*" NotificacaoEmail : dispara
+Afiliacao "1" -- "0..*" NotificacaoEmail : dispara
 CandidatoVoluntario "1" -- "0..1" Usuario : vira (após aprovação)
