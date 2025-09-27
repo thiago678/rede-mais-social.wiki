@@ -67,3 +67,70 @@ CandidatoVoluntario "1" -- "0..*" ValidacaoEmailToken : recebe
 CandidatoVoluntario "1" -- "1" Afiliação : gera
 CandidatoVoluntario "1" -- "0..*" CertidaoNegativa : anexa (PJ)
 CandidatoVoluntario "0..1" -- "1" RepresentanteLegal : é representado por (PJ)
+
+
+---
+
+# 🧩 Domínio — UC003 (Aprovar Afiliação – Rede Mais Social)
+
+```markdown
+## Domínio — UC003 (Aprovar Afiliação – Rede Mais Social)
+
+```mermaid
+classDiagram
+direction LR
+
+class RepresentanteRMS {
+  +id: UUID
+  +nome: string
+  +email: string
+  +perfil: string
+}
+
+class ONG {
+  +id: UUID
+  +nome: string
+  +cnpj: string
+  +areaAtuacao: string
+  +necessidades: string
+}
+
+class Campanha {
+  +id: UUID
+  +titulo: string
+  +descricao: string
+  +tagsPerfil: string
+}
+
+class Recomendacao {
+  +id: UUID
+  +criadoEm: datetime
+}
+
+class Usuario {
+  +id: UUID
+  +login: string
+  +senhaHash: string
+  +role: enum(VOLUNTARIO,RMS)
+}
+
+class NotificacaoEmail {
+  +id: UUID
+  +assunto: string
+  +corpo: string
+  +enviadoEm: datetime
+  +destinatario: string
+}
+
+class Afiliação {
+  +id: UUID
+  +status: enum(AguardandoAprovação,Aprovado,Rejeitado)
+}
+
+RepresentanteRMS "1" -- "0..*" Afiliação : avalia
+Afiliação "1" -- "0..*" Recomendacao : emite
+Recomendacao "1" -- "0..1" ONG : sugere
+Recomendacao "1" -- "0..1" Campanha : sugere
+Afiliação "1" -- "0..*" NotificacaoEmail : dispara
+Afiliação "1" -- "1" Usuario : cria acesso
+
