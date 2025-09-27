@@ -1,3 +1,25 @@
+## Relacionamento entre Atividade 01 e Atividade 02
+
+Na **Atividade 01**, foram elaborados:  
+- A **Lista de Classes Candidatas**, identificadas a partir dos cenários de uso **UC002 (Solicitar Afiliação – Voluntário)** e **UC003 (Aprovar Afiliação – R+S)**.  
+- O **Protótipo (Sequência de Telas)**, que detalhou passo a passo o fluxo de interação dos usuários com a plataforma.  
+
+---
+
+A partir desses elementos, na **Atividade 02** foi possível estruturar o **Diagrama de Classes de Domínio**.  
+
+- Cada **tela do protótipo** foi traduzida em **entidades/classes** relevantes para o domínio:  
+  - *Formulário de Perfil/Habilidades* → `Perfil`, `Habilidade`, `Interesse`  
+  - *Tela de Validação de E-mail* → `ValidacaoEmailToken`  
+  - *Fluxo de Aprovação* → `Afiliacao`, `Recomendacao`, `ONG`, `Campanha`, `NotificacaoEmail`  
+
+- As **classes candidatas** da Atividade 01 foram refinadas e consolidadas em um **único Diagrama de Domínio**, que integra os dois cenários de uso.
+
+---
+
+✅ Dessa forma, há **coerência entre as entregas**: o que foi levantado na *Atividade 01* (regras, telas e candidatos a classes) fundamenta os **diagramas de classes do domínio** apresentados nesta *Atividade 02*.
+
+
 ## Domínio — UC002 (Solicitar Afiliação – Voluntário)
 
 ```mermaid
