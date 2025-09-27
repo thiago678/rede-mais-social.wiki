@@ -67,13 +67,7 @@ CandidatoVoluntario "1" -- "0..*" ValidacaoEmailToken : recebe
 CandidatoVoluntario "1" -- "1" Afiliacao : gera
 CandidatoVoluntario "1" -- "0..*" CertidaoNegativa : anexa (PJ)
 CandidatoVoluntario "0..1" -- "1" RepresentanteLegal : representado por (PJ)
-
-
----
-
-# 🧩 Domínio — UC003 (Aprovar Afiliação – Rede Mais Social)
-
-```markdown
+```
 ## Domínio — UC003 (Aprovar Afiliação – Rede Mais Social)
 
 ```mermaid
@@ -133,13 +127,7 @@ Recomendacao "1" -- "0..1" ONG : sugere
 Recomendacao "1" -- "0..1" Campanha : sugere
 Afiliacao "1" -- "0..*" NotificacaoEmail : dispara
 Afiliacao "1" -- "1" Usuario : cria acesso
-
-
----
-
-# 🧩 Domínio Consolidado (UC002 + UC003)
-
-```markdown
+```
 ## Domínio Consolidado (UC002 + UC003)
 
 ```mermaid
@@ -193,3 +181,4 @@ Recomendacao "0..*" -- "0..1" ONG : sugere
 Recomendacao "0..*" -- "0..1" Campanha : sugere
 Afiliacao "1" -- "0..*" NotificacaoEmail : dispara
 CandidatoVoluntario "1" -- "0..1" Usuario : vira (após aprovação)
+```
