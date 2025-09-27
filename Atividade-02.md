@@ -246,6 +246,93 @@ Recomendacao "1" -- "0..1" Campanha : sugere
 Afiliacao "1" -- "0..*" NotificacaoEmail : dispara
 Afiliacao "1" -- "1" Usuario : cria acesso
 ```
+## Classes do Domínio – Consolidado (UC002 + UC003)
+
+**CandidatoVoluntario**  
+- id: UUID  
+- email: string  
+- cpfCnpj: string  
+- tipoPessoa: enum(PF,PJ)  
+- nome: string  
+- statusAfiliacao: enum(Bloqueado, AguardandoValidacao, AguardandoAprovacao, Aprovado, Rejeitado)  
+
+**Perfil**  
+- id: UUID  
+- biografia: string  
+- disponibilidade: string  
+
+**Habilidade**  
+- id: UUID  
+- nome: string  
+
+**Interesse**  
+- id: UUID  
+- nome: string  
+
+**TermoAceite**  
+- id: UUID  
+- aceitoEm: datetime  
+- ip: string  
+
+**ValidacaoEmailToken**  
+- token: string  
+- expiracao: datetime  
+- usado: boolean  
+
+**CertidaoNegativa**  
+- id: UUID  
+- tipo: string  
+- arquivoUrl: string  
+- emitidaEm: date  
+
+**RepresentanteLegal**  
+- id: UUID  
+- nome: string  
+- email: string  
+- docIdentificacao: string  
+
+**Afiliacao**  
+- id: UUID  
+- criadoEm: datetime  
+- status: enum(AguardandoValidacao, AguardandoAprovacao, Aprovado, Rejeitado, Bloqueado)  
+
+**RepresentanteRMS**  
+- id: UUID  
+- nome: string  
+- email: string  
+- perfil: string  
+
+**ONG**  
+- id: UUID  
+- nome: string  
+- cnpj: string  
+- areaAtuacao: string  
+- necessidades: string  
+
+**Campanha**  
+- id: UUID  
+- titulo: string  
+- descricao: string  
+- tagsPerfil: string  
+
+**Recomendacao**  
+- id: UUID  
+- criadoEm: datetime  
+
+**Usuario**  
+- id: UUID  
+- login: string  
+- senhaHash: string  
+- role: enum(VOLUNTARIO, RMS)  
+
+**NotificacaoEmail**  
+- id: UUID  
+- assunto: string  
+- corpo: string  
+- enviadoEm: datetime  
+- destinatario: string  
+
+
 ## Domínio Consolidado (UC002 + UC003)
 
 ```mermaid
