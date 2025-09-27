@@ -1,54 +1,73 @@
-Links rápidos: [[Home]] • [[Atividade 01 ‐ 18 09 2025]] • [[Planejamento]] • [[Protótipo]] • [[Modelos UML]] • [[Requisitos]] • [[Contribuição Individual]]
+classDiagram
+direction LR
 
-# Possíveis Classes: 
+class CandidatoVoluntario {
+  +id: UUID
+  +email: string
+  +cpfCnpj: string
+  +tipoPessoa: enum(PF,PJ)
+  +nome: string
+  +sexo: string
+  +dataNascimento: date
+  +nacionalidade: string
+  +profissao: string
+  +statusAfiliação: enum(Bloqueado,AguardandoValidação,AguardandoAprovação,Aprovado,Rejeitado)
+}
 
-## Voluntario:  
+class Perfil {
+  +id: UUID
+  +biografia: string
+  +disponibilidade: string
+}
 
-### Atributos: 
+class Habilidade {
+  +id: UUID
+  +nome: string
+}
 
-*  email 
-* nome 
-* sexo 
-* data nascimento 
-* nacionalidade 
-* endereço residencial e comercial 
-* profissão 
+class Interesse {
+  +id: UUID
+  +nome: string
+}
 
-### Métodos:  
-* 	PrimeiroForms(Nome, ID_CPF_CNPF) 
-* 	ValidaExisteUsuario(), 
-* 	FormsIdentificacaoCandidato(email,nome, sexo, data 		nascimento, nacionalidade, endereço residencial e comercial, profissão) 
-* 	ExibirFormulario() 
-* 	CriaContaAcesso() 
-* 	ValidaEmail24(email) 
-* 	BuscaAntecedentePF()  
-* 	BuscaAntecedentePJ() 
-* 	ArmazenaInfosUsuario(nome,id_cpf_cnpj,endereco,idade,flag_email_validado,flag_antecedente_pf,flag_antecedente_pj) 
-* 	ExibeDiretrizes() 
-  
+class TermoAceite {
+  +id: UUID
+  +aceitoEm: datetime
+  +ip: string
+}
 
-## ONG: 
+class ValidacaoEmailToken {
+  +token: string
+  +expiracao: datetime  <<24h>>
+  +usado: boolean
+}
 
-### Métodos: 
+class CertidaoNegativa {
+  +id: UUID
+  +tipo: string
+  +arquivoUrl: string
+  +emitidaEm: date
+}
 
-* ValidaSessao()  
+class RepresentanteLegal {
+  +id: UUID
+  +nome: string
+  +email: string
+  +docIdentificacao: string
+}
 
-* ListaPendentes()  
+class Afiliação {
+  +id: UUID
+  +criadoEm: datetime
+  +atualizadoEm: datetime
+  +status: enum(AguardandoValidação,AguardandoAprovação,Aprovado,Rejeitado,Bloqueado)
+}
 
-* ExibiInfosCandidato()  
-
-* RegistraUsuarioValidado(id_user)  
-
-* RegistraUsuarioRejeitado(id_user) 
-
-* BuscaOngsRecomendadas()  
-
-* AprovaOngRecomendada 
-
-* GeraCredenciaisUsuario() 
-
-* BuscaAntecedentePF() 
-
-* BuscaAntecedentePJ() 
-
-* BuscaAntecedenteONG() 
+CandidatoVoluntario "1" -- "1" Perfil : possui >
+CandidatoVoluntario "1" -- "0..*" Habilidade : tem >
+CandidatoVoluntario "1" -- "0..*" Interesse : tem >
+CandidatoVoluntario "1" -- "0..1" TermoAceite : aceita >
+CandidatoVoluntario "1" -- "0..*" ValidacaoEmailToken : recebe >
+CandidatoVoluntario "1" -- "1" Afiliação : gera >
+CandidatoVoluntario "1" -- "0..*" CertidaoNegativa : anexa (PJ)
+CandidatoVoluntario "0..1" -- "1" RepresentanteLegal : é representado por (PJ)
