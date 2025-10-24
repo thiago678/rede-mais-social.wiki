@@ -20,7 +20,7 @@ A partir desses elementos, na **Atividade 02** foi possível estruturar o **Diag
 ## Classes do Domínio – UC002 (Solicitar Afiliação – Voluntário)
 
 **CandidatoVoluntario**  
-- id: UUID  
+- id: UU  
 - email: string  
 - cpfCnpj: string  
 - tipoPessoa: enum(PF,PJ)  
@@ -37,11 +37,11 @@ A partir desses elementos, na **Atividade 02** foi possível estruturar o **Diag
 - disponibilidade: string  
 
 **Habilidade**  
-- id: UUID  
+- id: UU  
 - nome: string  
 
 **Interesse**  
-- id: UUID  
+- id: UU  
 - nome: string  
 
 **TermoAceite**  
@@ -95,7 +95,7 @@ A partir desses elementos, na **Atividade 02** foi possível estruturar o **Diag
 - tagsPerfil: string  
 
 **Recomendacao**  
-- id: UUID  
+- id: UU  
 - criadoEm: datetime  
 
 **Usuario**  
@@ -121,7 +121,7 @@ A partir desses elementos, na **Atividade 02** foi possível estruturar o **Diag
 ## Classes do Domínio – Consolidado (UC002 + UC003)
 
 **CandidatoVoluntario**  
-- id: UUID  
+- id: UU  
 - email: string  
 - cpfCnpj: string  
 - tipoPessoa: enum(PF,PJ)  
