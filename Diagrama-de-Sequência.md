@@ -1,6 +1,7 @@
 UC002 - Solicita Afiliação :
 
 Arquivo Draw.io: [fluxo_1.drawio](https://github.com/user-attachments/files/23746034/fluxo_1.drawio)
+
 Imagem Png: https://github.com/user-attachments/assets/5cdc1d98-777c-46a5-9669-12cb0d63309c
 
 UC003 - Aprova Afiliação:
