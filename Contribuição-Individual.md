@@ -1,4 +1,4 @@
-Links rápidos: [[Home]] • [[Sequencia de Telas]] • [[Planejamento]] • [[Protótipo]] • [[Modelos UML]] • [[Requisitos]] • [[Contribuição Individual]]
+Links rápidos: [[Home]] • [[Sequencia de Telas]] • [[Planejamento]] • [[Protótipo]] • [[Modelos UML]] • [[Diagrama de Sequencia e Diagrama de Classes de Projeto]] • [[Requisitos]] • [[Contribuição Individual]]
 
 # Contribuição Individual
 
