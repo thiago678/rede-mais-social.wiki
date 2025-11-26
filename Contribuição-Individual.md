@@ -1,4 +1,4 @@
-Links rápidos: [[Home]] • [[Atividade 01 ‐ 18 09 2025]] • [[Planejamento]] • [[Protótipo]] • [[Modelos UML]] • [[Requisitos]] • [[Contribuição Individual]]
+Links rápidos: [[Home]] • [[Sequencia de Telas]] • [[Planejamento]] • [[Protótipo]] • [[Modelos UML]] • [[Requisitos]] • [[Contribuição Individual]]
 
 # Contribuição Individual
 
