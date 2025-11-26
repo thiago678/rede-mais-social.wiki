@@ -1,3 +1,6 @@
+Links rápidos: [[Home]] • [[Sequencia de Telas]] • [[Planejamento]] • [[Protótipo]] • [[Modelos UML]] • [[Diagrama de Sequencia e Diagrama de Classes de Projeto]] • [[Requisitos]] • [[Contribuição Individual]]
+
+
 Todas as Classes presentes no cenário de aprovação de afiliação e solicitação de afiliação:
 
 Diagrama Draw.io: [case_1.drawio](https://github.com/user-attachments/files/23746169/case_1.drawio)
