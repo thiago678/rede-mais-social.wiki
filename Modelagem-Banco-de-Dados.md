@@ -23,7 +23,7 @@ Links rápidos: [[Home]] • [[Diagrama de Sequência]] • [[Sequencia de Telas
 
 - ativo
 
-- REPRESENTANTE_RS
+- # REPRESENTANTE_RS
 
 - id_representante (identificador)
 
@@ -55,7 +55,7 @@ Links rápidos: [[Home]] • [[Diagrama de Sequência]] • [[Sequencia de Telas
 
 - estado
 
-- CAMPANHA
+- # CAMPANHA
 
 - id_campanha (identificador)
 
@@ -69,7 +69,7 @@ Links rápidos: [[Home]] • [[Diagrama de Sequência]] • [[Sequencia de Telas
 
 - id_ong (associação com ONG)
 
-- AFILIACAO
+- # AFILIACAO
 
 - id_afiliacao (identificador)
 
@@ -103,7 +103,7 @@ Links rápidos: [[Home]] • [[Diagrama de Sequência]] • [[Sequencia de Telas
 
 - id_voluntario (associação com VOLUNTARIO quando aprovado)
 
-- RECOMENDACAO
+- # RECOMENDACAO
 
 - id_recomendacao (identificador)
 
@@ -121,11 +121,11 @@ Links rápidos: [[Home]] • [[Diagrama de Sequência]] • [[Sequencia de Telas
 
 ***
 
-- 1.2. Relacionamentos e cardinalidades
+- ## 1.2. Relacionamentos e cardinalidades
 
 
 ***
-- REPRESENTANTE_RS – AFILIACAO
+- ## REPRESENTANTE_RS – AFILIACAO
 
 - Um representante da Rede Mais Social pode analisar várias afiliações.
 
@@ -133,7 +133,7 @@ Links rápidos: [[Home]] • [[Diagrama de Sequência]] • [[Sequencia de Telas
 
 - Cardinalidade: REPRESENTANTE_RS (1) —— (0,N) AFILIACAO
 
-- VOLUNTARIO – AFILIACAO
+- # VOLUNTARIO – AFILIACAO
 
 - Um voluntário aprovado pode ter feito uma ou mais solicitações (ex.: histórico).
 
@@ -142,7 +142,7 @@ Links rápidos: [[Home]] • [[Diagrama de Sequência]] • [[Sequencia de Telas
 - Cardinalidade: VOLUNTARIO (1) —— (0,N) AFILIACAO
 (no início id_voluntario é nulo; é preenchido após aprovação)
 
-- ONG – CAMPANHA
+- # ONG – CAMPANHA
 
 - Uma ONG pode ter várias campanhas.
 
@@ -150,7 +150,7 @@ Links rápidos: [[Home]] • [[Diagrama de Sequência]] • [[Sequencia de Telas
 
 - Cardinalidade: ONG (1) —— (0,N) CAMPANHA
 
-- VOLUNTARIO – RECOMENDACAO
+- # VOLUNTARIO – RECOMENDACAO
 
 - Um voluntário pode receber várias recomendações.
 
@@ -158,7 +158,7 @@ Links rápidos: [[Home]] • [[Diagrama de Sequência]] • [[Sequencia de Telas
 
 - Cardinalidade: VOLUNTARIO (1) —— (0,N) RECOMENDACAO
 
-- ONG – RECOMENDACAO
+- # ONG – RECOMENDACAO
 
 - Uma ONG pode ser alvo de várias recomendações.
 
@@ -166,7 +166,7 @@ Links rápidos: [[Home]] • [[Diagrama de Sequência]] • [[Sequencia de Telas
 
 - Cardinalidade: ONG (1) —— (0,N) RECOMENDACAO
 
-- CAMPANHA – RECOMENDACAO
+- # CAMPANHA – RECOMENDACAO
 
 - Uma campanha pode aparecer em várias recomendações.
 
@@ -174,7 +174,7 @@ Links rápidos: [[Home]] • [[Diagrama de Sequência]] • [[Sequencia de Telas
 
 - Cardinalidade: CAMPANHA (1) —— (0,N) RECOMENDACAO
 
-- AFILIACAO – RECOMENDACAO
+- # AFILIACAO – RECOMENDACAO
 
 - Uma afiliação aprovada pode gerar uma ou mais recomendações.
 
@@ -184,4 +184,4 @@ Links rápidos: [[Home]] • [[Diagrama de Sequência]] • [[Sequencia de Telas
 
 
 ***
-- Modelo Lógico: 
+- ## Modelo Lógico: 
