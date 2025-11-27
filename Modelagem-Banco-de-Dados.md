@@ -7,35 +7,35 @@ VOLUNTARIO
 
 
 ***
-- **id_voluntario (identificador)
+- id_voluntario (identificador)
 
-- **nome
+- nome
 
-- **email
+- email
 
-- **telefone
+- telefone
 
-- **habilidades
+- habilidades
 
-- **interesses
+- interesses
 
-- **data_cadastro
+- data_cadastro
 
-- **ativo
+- ativo
 
-- **REPRESENTANTE_RS
+- REPRESENTANTE_RS
 
-- **id_representante (identificador)
+- id_representante (identificador)
 
-- **nome
+- nome
 
-- **email
+- email
 
-- **cargo
+- cargo
 
-- **ativo
+- ativo
 
-- **ONG
+- ONG
 
 id_ong (identificador)
 
