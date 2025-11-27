@@ -185,3 +185,142 @@ Links rápidos: [[Home]] • [[Diagrama de Sequência]] • [[Sequencia de Telas
 
 ***
 - ## Modelo Lógico: 
+
+- ## 2.1. Esquema relacional
+
+- # REPRESENTANTE_RS
+
+- id_representante PK
+
+- nome
+
+- email (UNIQUE)
+
+- senha_hash
+
+- cargo
+
+- ativo
+
+- # ONG
+
+- id_ong PK
+
+- nome
+
+- cnpj
+
+- email
+
+- telefone
+
+- area_atuacao
+
+- site
+
+- cidade
+
+- estado
+
+- # CAMPANHA
+
+- id_campanha PK
+
+- id_ong FK → ONG(id_ong)
+
+- titulo
+
+- descricao
+
+- tipo
+
+- data_inicio
+
+- data_fim
+
+- # VOLUNTARIO
+
+- id_voluntario PK
+
+- nome
+
+- email (UNIQUE)
+
+- senha_hash
+
+- telefone
+
+- habilidades
+
+- interesses
+
+- data_cadastro
+
+- ativo
+
+- # AFILIACAO
+
+- id_afiliacao PK
+
+- nome_voluntario
+
+- email_voluntario
+
+- telefone_voluntario
+
+- habilidades
+
+- interesses
+
+- aceitou_termos
+
+- data_solicitacao
+
+- status
+
+- motivo_recusa
+
+- data_decisao
+
+- email_validado
+
+- token_validacao
+
+- data_validacao_email
+
+- id_representante FK → REPRESENTANTE_RS(id_representante)
+
+- id_voluntario FK → VOLUNTARIO(id_voluntario)
+
+- # RECOMENDACAO
+
+- id_recomendacao PK
+
+- data_recomendacao
+
+- observacoes
+
+- id_afiliacao FK → AFILIACAO(id_afiliacao)
+
+- id_voluntario FK → VOLUNTARIO(id_voluntario)
+
+- id_ong FK → ONG(id_ong)
+
+- id_campanha FK → CAMPANHA(id_campanha)
+
+## REPRESENTANTE_RS(id_representante, nome, email, senha_hash, cargo, ativo)
+
+ONG(id_ong, nome, cnpj, email, telefone, area_atuacao, site, cidade, estado)
+
+CAMPANHA(id_campanha, titulo, descricao, tipo, data_inicio, data_fim, id_ong)
+
+VOLUNTARIO(id_voluntario, nome, email, senha_hash, telefone, habilidades, interesses, data_cadastro, ativo)
+
+AFILIACAO(id_afiliacao, nome_voluntario, email_voluntario, telefone_voluntario,
+          habilidades, interesses, aceitou_termos, data_solicitacao,
+          status, motivo_recusa, data_decisao, email_validado,
+          token_validacao, data_validacao_email,
+          id_representante, id_voluntario)
+
+RECOMENDACAO(id_recomendacao, data_recomendacao, observacoes,
+             id_afiliacao, id_voluntario, id_ong, id_campanha)
