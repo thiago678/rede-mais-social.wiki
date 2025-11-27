@@ -2,6 +2,10 @@ Links rápidos: [[Home]] • [[Diagrama de Sequência]] • [[Sequencia de Telas
 
 # Modelagem de Banco de Dados – Rede Mais Social
 
+# Arquivo SQL:
+
+[rede_mais_social_com_dados.sql](https://github.com/user-attachments/files/23781800/rede_mais_social_com_dados.sql)
+
 Esta página documenta a modelagem do banco de dados utilizada para os casos de uso:
 
 - **UC002 – Solicitar Afiliação (Voluntário)**
