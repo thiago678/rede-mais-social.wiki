@@ -37,149 +37,151 @@ VOLUNTARIO
 
 - ONG
 
-id_ong (identificador)
+- id_ong (identificador)
 
-nome
+- nome
 
-cnpj
+- cnpj
 
-email
+- email
 
-telefone
+- telefone
 
-area_atuacao
+- area_atuacao
 
-site
+- site
 
-cidade
+- cidade
 
-estado
+- estado
 
-CAMPANHA
+- CAMPANHA
 
-id_campanha (identificador)
+- id_campanha (identificador)
 
-titulo
+- titulo
 
-tipo
+- tipo
 
-data_inicio
+- data_inicio
 
-data_fim
+- data_fim
 
-id_ong (associação com ONG)
+- id_ong (associação com ONG)
 
-AFILIACAO
+- AFILIACAO
 
-id_afiliacao (identificador)
+- id_afiliacao (identificador)
 
-nome_voluntario
+- nome_voluntario
 
-email_voluntario
+- email_voluntario
 
-telefone_voluntario
+- telefone_voluntario
 
-habilidades
+- habilidades
 
-interesses
+- interesses
 
-aceitou_termos
+- aceitou_termos
 
-data_solicitacao
+- data_solicitacao
 
-status (PENDENTE / APROVADA / RECUSADA)
+- status (PENDENTE / APROVADA / RECUSADA)
 
-motivo_recusa
+- motivo_recusa
 
-data_decisao
+- data_decisao
 
-email_validado
+- email_validado
 
-token_validacao
+- token_validacao
 
-data_validacao_email
+- data_validacao_email
 
-id_representante (associação com REPRESENTANTE_RS)
+- id_representante (associação com REPRESENTANTE_RS)
 
-id_voluntario (associação com VOLUNTARIO quando aprovado)
+- id_voluntario (associação com VOLUNTARIO quando aprovado)
 
-RECOMENDACAO
+- RECOMENDACAO
 
-id_recomendacao (identificador)
+- id_recomendacao (identificador)
 
-data_recomendacao
+- data_recomendacao
 
-observacoes
+- observacoes
 
-id_afiliacao (de qual pedido veio)
+- id_afiliacao (de qual pedido veio)
 
-id_voluntario (quem foi recomendado)
+- id_voluntario (quem foi recomendado)
 
-id_ong
+- id_ong
 
-id_campanha (opcional)
-
-***
-
-1.2. Relacionamentos e cardinalidades
-
+- id_campanha (opcional)
 
 ***
-REPRESENTANTE_RS – AFILIACAO
 
-Um representante da Rede Mais Social pode analisar várias afiliações.
+- 1.2. Relacionamentos e cardinalidades
 
-Uma afiliação é analisada por no máximo um representante.
 
-Cardinalidade: REPRESENTANTE_RS (1) —— (0,N) AFILIACAO
+***
+- REPRESENTANTE_RS – AFILIACAO
 
-VOLUNTARIO – AFILIACAO
+- Um representante da Rede Mais Social pode analisar várias afiliações.
 
-Um voluntário aprovado pode ter feito uma ou mais solicitações (ex.: histórico).
+- Uma afiliação é analisada por no máximo um representante.
 
-Uma afiliação aprovada gera no máximo um voluntário.
+- Cardinalidade: REPRESENTANTE_RS (1) —— (0,N) AFILIACAO
 
-Cardinalidade: VOLUNTARIO (1) —— (0,N) AFILIACAO
+- VOLUNTARIO – AFILIACAO
+
+- Um voluntário aprovado pode ter feito uma ou mais solicitações (ex.: histórico).
+
+- Uma afiliação aprovada gera no máximo um voluntário.
+
+- Cardinalidade: VOLUNTARIO (1) —— (0,N) AFILIACAO
 (no início id_voluntario é nulo; é preenchido após aprovação)
 
-ONG – CAMPANHA
+- ONG – CAMPANHA
 
-Uma ONG pode ter várias campanhas.
+- Uma ONG pode ter várias campanhas.
 
-Uma campanha pertence a uma única ONG.
+- Uma campanha pertence a uma única ONG.
 
-Cardinalidade: ONG (1) —— (0,N) CAMPANHA
+- Cardinalidade: ONG (1) —— (0,N) CAMPANHA
 
-VOLUNTARIO – RECOMENDACAO
+- VOLUNTARIO – RECOMENDACAO
 
-Um voluntário pode receber várias recomendações.
+- Um voluntário pode receber várias recomendações.
 
-Cada recomendação é feita para um voluntário.
+- Cada recomendação é feita para um voluntário.
 
-Cardinalidade: VOLUNTARIO (1) —— (0,N) RECOMENDACAO
+- Cardinalidade: VOLUNTARIO (1) —— (0,N) RECOMENDACAO
 
-ONG – RECOMENDACAO
+- ONG – RECOMENDACAO
 
-Uma ONG pode ser alvo de várias recomendações.
+- Uma ONG pode ser alvo de várias recomendações.
 
-Cada recomendação envolve uma ONG.
+- Cada recomendação envolve uma ONG.
 
-Cardinalidade: ONG (1) —— (0,N) RECOMENDACAO
+- Cardinalidade: ONG (1) —— (0,N) RECOMENDACAO
 
-CAMPANHA – RECOMENDACAO
+- CAMPANHA – RECOMENDACAO
 
-Uma campanha pode aparecer em várias recomendações.
+- Uma campanha pode aparecer em várias recomendações.
 
-Uma recomendação pode apontar para no máximo uma campanha específica (campo opcional).
+- Uma recomendação pode apontar para no máximo uma campanha específica (campo opcional).
 
-Cardinalidade: CAMPANHA (1) —— (0,N) RECOMENDACAO
+- Cardinalidade: CAMPANHA (1) —— (0,N) RECOMENDACAO
 
-AFILIACAO – RECOMENDACAO
+- AFILIACAO – RECOMENDACAO
 
-Uma afiliação aprovada pode gerar uma ou mais recomendações.
+- Uma afiliação aprovada pode gerar uma ou mais recomendações.
 
-Cada recomendação está associada a uma única afiliação.
+- Cada recomendação está associada a uma única afiliação.
 
-Cardinalidade: AFILIACAO (1) —— (0,N) RECOMENDACAO
+- Cardinalidade: AFILIACAO (1) —— (0,N) RECOMENDACAO
 
-Modelo Lógico: 
+
+***
+- Modelo Lógico: 
