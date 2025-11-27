@@ -1,6 +1,6 @@
 # Planejamento
 
-Links rápidos: [[Home]] • [[Diagrama de Sequência]] • [[Sequencia de Telas]] • [[Planejamento]] • [[Protótipo]] • [[Modelos UML]] • [[Diagrama de Sequencia e Diagrama de Classes de Projeto]] • [[Requisitos]] • [[Contribuição Individual]] • [[Modelagem Banco de Dados]] • [[Referências]]
+Links rápidos: [[Home]] • [[Diagrama de Sequência]] • [[Sequencia de Telas]] • [[Planejamento]] • [[Protótipo]] • [[Diagrama de Sequencia e Diagrama de Classes de Projeto]] • [[Contribuição Individual]] • [[Modelagem Banco de Dados]] • [[Referências]]
 
 ## Sprints e Entregas
 - **Sprint 1**: Setup do repositório (branches, README e WIKI) + Protótipo UC002 (Thiago) e UC003 (Lorenzo).
