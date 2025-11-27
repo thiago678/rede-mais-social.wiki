@@ -121,5 +121,4 @@ id_campanha (opcional)
 
 ***
 
-Modelo Lógico: ### ## > 
-***
+Modelo Lógico: 
